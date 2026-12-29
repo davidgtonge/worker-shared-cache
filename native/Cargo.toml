@@ -13,10 +13,10 @@ crate-type = ["cdylib"]
 [dependencies]
 napi = { version = "3", default-features = false, features = ["napi4"] }
 napi-derive = "3"
-quick_cache = "0.7"
+quick_cache = "1.0"
 
 [target.'cfg(all(target_os = "linux", target_env = "gnu"))'.dependencies]
-mimalloc = "0.1"
+mimalloc = "3.7"
 
 # Node loads the addon with dlopen, and musl can't give a dlopen'd library mimalloc's default
 # initial-exec thread-local storage ("initial-exec TLS resolves to dynamic definition").
